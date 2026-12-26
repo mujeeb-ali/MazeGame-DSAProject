@@ -1,76 +1,33 @@
 # Maze Game
 
-## Project Overview
-The Maze Game combines the power of **Data Structures and Algorithms** with a **Graphical User Interface (GUI)** to deliver an interactive and engaging maze-solving experience. With dynamic maze generation and Dijkstra's algorithm, players can navigate or watch the maze being solved automatically.
+Play a maze with the arrow keys, then let Dijkstra’s algorithm find a shortest path. The Java Swing interface lets you compare your route with the computer’s solution.
 
----
+![Maze Game](MazeGame.png)
 
-## Features
-- **Maze Generation**: Dynamically generates unique mazes for each gameplay session.
-- **Interactive GUI**: A user-friendly interface designed for seamless navigation and gameplay.
-- **Pathfinding**: Utilizes Dijkstra's algorithm to determine the shortest path in the maze.
+## Run locally
 
----
+Use a desktop environment and a recent JDK such as Java 21. The keyboard handler uses modern switch syntax.
 
-## How to Run the Project
 
-### Prerequisites
-1. **Java Development Kit (JDK)**
-   - Ensure JDK 8 or higher is installed on your system.
-   - Add `java` and `javac` to your system's PATH environment variable.
+```sh
+git clone https://github.com/mujeeb-ali/MazeGame-DSAProject.git
+cd MazeGame-DSAProject
+```
 
-2. **Required Files**
-   - Download the project folder, which includes the following:
-     - `Cell.java`
-     - `MazeGame.java`
-     - `MazeGUI.java`
-     - `DijkstraSolver.java`
-     - `Maze.java`
-     - `Levels.java`
-     - `MazeGame.png`
-     - Supporting `.class` files (if precompiled)
-  
----
+```sh
+javac *.java
+java MazeGame
+```
 
-## Steps to Run
+In an IDE, open the repository folder and run the main method in [MazeGame.java](MazeGame.java).
 
-### Option 1: Using an IDE
-1. Open an Integrated Development Environment (IDE) like IntelliJ IDEA, Eclipse, or VS Code.
-2. Import the project folder into the IDE.
-3. Compile all the `.java` files.
-4. Run the `MazeGame` class to launch the game.
+## Play and explore
 
-### Option 2: Using the Command Line
-1. Open a terminal or command prompt and navigate to the project folder.
-2. Compile all Java files:
-   ```bash
-   javac MazeGame.java
-   ```
-3. Run the main program:
-   ```bash
-   java MazeGame
-   ```
+Choose **Play as Human** to move with the arrow keys. Choose **Let Computer Solve** to watch the solver. Try counting your moves before comparing the two routes.
 
----
-
-## How to Play
-1. **Launch the Game**: 
-   - Start the program to open the GUI.
-2. **Navigate the Maze**:
-   - Use arrow keys to move through the maze in "Human Mode".
-3. **Automatic Solver**:
-   - Switch to the "Let Computer Solve" mode to see Dijkstra's algorithm in action.
-
----
-
-## Important Notes
-- Ensure all files in the project folder remain intact and are not renamed or removed.
-- The game requires a **Java Runtime Environment (JRE)** to execute compiled `.class` files.
-- The GUI is optimized for players of all skill levels, with scalable difficulty settings.
-
----
-
-## Project Links
-- **GitHub Repository**: [Maze Game Repository](https://github.com/mujeeb-ali/MazeGame-DSAProject-.git)  
-
---- 
+| Source | What to look for |
+| --- | --- |
+| [MazeGUI.java](MazeGUI.java) | Mode selection, keyboard input and drawing |
+| [DijkstraSolver.java](DijkstraSolver.java) | Shortest-path search |
+| [Maze.java](Maze.java) and [Cell.java](Cell.java) | Maze structure and individual cells |
+| [Levels.java](Levels.java) | Level definitions |
