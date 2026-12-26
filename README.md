@@ -1,8 +1,23 @@
+<img src=".github/readme-banner.svg" width="100%" alt="Maze Game · Java, Swing, Dijkstra">
+
 # Maze Game
 
 Play a maze with the arrow keys, then let Dijkstra’s algorithm find a shortest path. The Java Swing interface lets you compare your route with the computer’s solution.
 
 ![Maze Game](MazeGame.png)
+
+## How a move reaches the screen
+
+Compare a manual route and a solver route on the same level. Watch where the two paths first diverge.
+
+```mermaid
+flowchart LR
+A[Level] --> B[Maze grid]
+B --> C[Arrow keys]
+B --> D[Dijkstra solver]
+C --> E[Swing display]
+D --> E
+```
 
 ## Run locally
 
